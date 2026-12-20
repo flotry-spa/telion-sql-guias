@@ -1,0 +1,38 @@
+{
+  "name": "telion-sql-guias",
+  "version": "1.0.0",
+  "description": "34 bloques PostgreSQL con datos sintéticos y resultados verificables: conciliación del RCV del SII con el ERP, facturas recibidas, idempotencia y controles de reportes.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "FLOTRY SpA (TELION)",
+  "homepage": "https://github.com/flotry-spa/telion-sql-guias#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flotry-spa/telion-sql-guias.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flotry-spa/telion-sql-guias/issues"
+  },
+  "keywords": [
+    "postgresql",
+    "sql",
+    "erp",
+    "conciliacion",
+    "sii",
+    "idempotencia",
+    "webhooks",
+    "data-quality",
+    "chile"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "verificar": "node herramientas/verificar.mjs",
+    "test": "node herramientas/verificar.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.16"
+  }
+}

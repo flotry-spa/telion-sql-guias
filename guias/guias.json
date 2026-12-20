@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "integracion-sin-duplicados-idempotencia-avisos-conciliacion",
+    "titulo": "Integración de sistemas sin duplicados: idempotencia, webhooks y conciliación",
+    "url": "https://telion.cl/recursos/integracion-sin-duplicados-idempotencia-avisos-conciliacion/",
+    "publicada": true,
+    "bloques": 9
+  },
+  {
+    "slug": "controles-antes-de-publicar-un-reporte-automatizado",
+    "titulo": "Reporte automatizado: los controles que deben pasar antes de publicarlo",
+    "url": "https://telion.cl/recursos/controles-antes-de-publicar-un-reporte-automatizado/",
+    "publicada": true,
+    "bloques": 9
+  },
+  {
+    "slug": "facturas-recibidas-aceptar-o-reclamar-en-8-dias",
+    "titulo": "Facturas recibidas: cruzarlas y aceptar o reclamar antes del octavo día",
+    "url": "https://telion.cl/recursos/facturas-recibidas-aceptar-o-reclamar-en-8-dias/",
+    "publicada": true,
+    "bloques": 9
+  },
+  {
+    "slug": "registro-de-compras-sii-contra-erp-control-mensual",
+    "titulo": "El Registro de Compras y Ventas contra el ERP, cada mes, antes del F29",
+    "url": "https://telion.cl/recursos/registro-de-compras-sii-contra-erp-control-mensual/",
+    "publicada": true,
+    "bloques": 7
+  }
+]

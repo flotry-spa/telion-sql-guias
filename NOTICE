@@ -1,0 +1,18 @@
+TELION · Ejemplos SQL de cuatro guías técnicas
+
+TELION es una marca de la cartera de FLOTRY SpA. https://telion.cl/
+
+La licencia MIT cubre los archivos SQL, su manifiesto, el verificador y la
+documentación de este paquete. No cubre el texto de las guías enlazadas, los
+documentos o marcas de terceros ni la marca TELION.
+
+Todos los datos son sintéticos. Los RUT de ejemplo tienen un dígito verificador
+inválido a propósito: no identifican a ningún contribuyente y no deben usarse
+para consultar a nadie.
+
+El material es técnico e informativo. No es asesoría tributaria, contable ni
+legal. Verifica plazos, códigos y formatos en las fuentes oficiales que enlaza
+cada guía.
+
+El verificador usa PGlite 0.5.16, que npm descarga aparte y conserva su propia
+licencia. Este paquete no lo incluye.
