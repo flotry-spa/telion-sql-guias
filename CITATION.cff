@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Si usas estos ejemplos, puedes citarlos así."
-title: "TELION SQL: ejemplos PostgreSQL verificables para conciliación, facturas recibidas, idempotencia y controles de reportes"
+title: "TELION SQL: 34 ejemplos PostgreSQL verificables para conciliación ERP, facturas recibidas, idempotencia y controles de reportes"
 type: software
 authors:
   - name: "FLOTRY SpA (TELION)"
@@ -8,6 +8,14 @@ authors:
 version: 1.0.0
 date-released: 2026-12-20
 license: MIT
+doi: 10.5281/zenodo.25487114
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25487114
+    description: "Versión 1.0.0 archivada en Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.25487113
+    description: "Todas las versiones; lleva a la más reciente"
 repository-code: "https://github.com/flotry-spa/telion-sql-guias"
 url: "https://telion.cl/recursos/"
 keywords:

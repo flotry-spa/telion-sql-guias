@@ -67,6 +67,14 @@ Todos los datos son inventados. Los seis RUT de ejemplo tienen un dígito verifi
 
 - **1.0.0 · 20-12-2026.** Primera versión pública. Los 34 bloques coinciden con el SQL publicado ese día en las cuatro guías de telion.cl. Dos bloques de facturas usan la columna `referencia_interna`, como la guía actual.
 
+## Cómo citar
+
+La versión 1.0.0 está archivada en Zenodo como software, con un DOI permanente. No es una investigación ni pasó por revisión de pares.
+
+> FLOTRY SpA (TELION). (2026). *TELION SQL: 34 ejemplos PostgreSQL verificables para conciliación ERP, facturas recibidas, idempotencia y controles de reportes* (versión 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25487114
+
+Para citar el proyecto sin fijar una versión, usa https://doi.org/10.5281/zenodo.25487113. El archivo [CITATION.cff](CITATION.cff) tiene los mismos datos para gestores de referencias.
+
 ## Más recursos de TELION
 
 - [Guías técnicas](https://telion.cl/recursos/) sobre integración, reportes y conciliación.
@@ -76,4 +84,4 @@ TELION es una marca de FLOTRY SpA (Chile) que desarrolla software e integracione
 
 ## English summary
 
-Runnable PostgreSQL examples, with synthetic data, for ERP reconciliation against Chile's SII purchase register, incoming invoice controls, webhook idempotency and quality gates before publishing automated reports. Each block declares its expected result, and `npm ci --ignore-scripts && npm test` reproduces all 34 checks with PGlite, without installing a database server. The examples and comments are in Spanish. MIT licensed.
+Runnable PostgreSQL examples, with synthetic data, for ERP reconciliation against Chile's SII purchase register, incoming invoice controls, webhook idempotency and quality gates before publishing automated reports. Each block declares its expected result, and `npm ci --ignore-scripts && npm test` reproduces all 34 checks with PGlite, without installing a database server. The examples and comments are in Spanish. MIT licensed. Version 1.0.0 is archived at https://doi.org/10.5281/zenodo.25487114.
