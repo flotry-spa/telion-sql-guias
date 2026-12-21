@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si usas estos ejemplos, puedes citarlos así."
+title: "TELION SQL: ejemplos PostgreSQL verificables para conciliación, facturas recibidas, idempotencia y controles de reportes"
+type: software
+authors:
+  - name: "FLOTRY SpA (TELION)"
+    website: "https://telion.cl"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/flotry-spa/telion-sql-guias"
+url: "https://telion.cl/recursos/"
+keywords:
+  - PostgreSQL
+  - SQL
+  - conciliación
+  - idempotencia
+  - ERP
+  - Chile
