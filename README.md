@@ -82,6 +82,15 @@ Para citar el proyecto sin fijar una versión, usa https://doi.org/10.5281/zenod
 
 TELION es una marca de FLOTRY SpA (Chile) que desarrolla software e integraciones para empresas. Si encuentras un error en un ejemplo, abre un issue en este repositorio.
 
+## Aplicarlo en tu empresa
+
+Estos ejemplos usan datos inventados. Para aplicar los mismos controles a tus sistemas:
+
+- [Integración de sistemas, datos y APIs](https://telion.cl/servicios/integracion-con-sistemas-datos-y-apis/): idempotencia, facturas recibidas y conciliación del Registro de Compras con el ERP.
+- [Automatización de reportes, análisis y alertas](https://telion.cl/servicios/automatizacion-de-reportes-analisis-y-alertas/): controles antes de publicar un reporte.
+
+Contacto: contacto@telion.cl.
+
 ## English summary
 
 Runnable PostgreSQL examples, with synthetic data, for ERP reconciliation against Chile's SII purchase register, incoming invoice controls, webhook idempotency and quality gates before publishing automated reports. Each block declares its expected result, and `npm ci --ignore-scripts && npm test` reproduces all 34 checks with PGlite, without installing a database server. The examples and comments are in Spanish. MIT licensed. Version 1.0.0 is archived at https://doi.org/10.5281/zenodo.25487114.
